@@ -1,0 +1,28 @@
+# Áreas de disco por nodo — ejemplo real del rescate 2026-12-09.
+# Columnas: nodo, área, ruta, GiB aprox, método.
+# El total a copiar es el USADO, no el provisionado (800 GiB provisionados,
+# 439 GiB usados en ese rescate).
+fleet-1	etc	/etc	0.02	tree
+fleet-1	home	/home/ec2-user	4.3	tar
+fleet-1	root	/root	7.9	tar
+fleet-1	docker-volumes	/var/lib/docker/volumes	0.4	tar
+fleet-1	opt	/opt	17	tar
+fleet-1	usr-local	/usr/local	2.5	tar
+fleet-2	tree	/opt/migracion/fleet-2	20	tree-via-fleet-4
+fleet-3	etc	/etc	0.02	tree
+fleet-3	home	/home/ec2-user	7.2	tar
+fleet-3	root	/root	6.0	tar
+fleet-3	opt	/opt	11	tar
+fleet-3	pg_dump	/opt/fleet-backups/pg_dump-2026-12-09	0.01	tree
+fleet-4	etc	/etc	0.02	tree
+fleet-4	docker-volumes	/var/lib/docker/volumes	1.2	tar
+fleet-4	root	/root	6.4	tar
+fleet-4	home	/home/ec2-user	9.3	tar
+fleet-4	opt-fleet-backups	/opt/fleet-backups	7.9	tar
+fleet-4	migracion	/opt/migracion	67	tar
+fleet-4	discovery-web	/data/discovery-web	38	tar
+fleet-5	etc	/etc	0.06	tree
+fleet-5	home	/home/ec2-user	57	tar
+fleet-5	root	/root	5.8	tar
+fleet-5	opt	/opt	14	tar
+fleet-5	docker-volumes	/var/lib/docker/volumes	0.3	tar

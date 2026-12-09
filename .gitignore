@@ -1,0 +1,25 @@
+# NUNCA commitear secretos. El escáner de secretos bloquea el push si hay
+# un valor secreto en un archivo pendiente. Las rutas van, los valores no.
+*.pem
+*.key
+*.age
+credentials
+.aws/
+.ssh/
+.env*
+**/.env*
+rclone.conf
+*.conf
+!config/rclone.conf.example
+id_rsa*
+*.p12
+*.pfx
+secrets*.yaml
+secrets*.enc.yaml
+*.tar
+*.tar.gz
+*.tar.zst
+*.part-*
+/manifests/*.json
+!manifests/*.example.json
+*.log

@@ -1,0 +1,22 @@
+# PLANTILLA — copia a ~/.config/rclone/rclone-mirror.conf y rellena.
+# NUNCA subas este archivo con valores reales al repo.
+# La config real vive fuera del repo, chmod 600, y se copia por scp
+# entre nodos (copia temporal destruida con shred tras usarla).
+#
+# [calamaro_andres]
+# type = drive
+# scope = drive
+# token = {"access_token":"...","token_type":"Bearer",...}
+# team_drive =
+#
+# [hola_planets]
+# type = drive
+# scope = drive
+# token = {"access_token":"...","token_type":"Bearer",...}
+#
+# Reglas aprendidas el 2026-12-09:
+# - El rol de instancia EC2 (env_auth=true) NO sirve para copiar S3 a
+#   Drive si no tiene s3:ListBucket: da 403. Usa un perfil IAM con
+#   permisos (AWS_PROFILE=...) y verifica con `rclone size` antes.
+# - La config en HP One era root:miguel 0600: rclone sin sudo no la
+#   podía leer (permission denied). Lanza con sudo -n env HOME=...
