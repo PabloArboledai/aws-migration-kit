@@ -76,6 +76,14 @@ rol de instancia sin permisos, `vmimport` bloqueado).
    se aplica solo a lo pendiente.
 7. **El snapshot en AWS no es rescate.** Si la cuenta muere, el snapshot
    muere con ella. El contenido tiene que estar fuera de AWS y verificado.
+8. **Registro vivo obligatorio.** Todo agente que trabaje en una migración
+   con este kit DEBE actualizar `PROGRESS.md` y `TODO.md` ANTES de cerrar,
+   y registrar su intento en `CHANGELOG.md`. No se repite un intento ya
+   registrado sin leer `CHANGELOG.md` primero. Sin actualización del
+   registro, el trabajo no está terminado. Ver
+   [`docs/MUSE-AGENTS.md`](docs/MUSE-AGENTS.md) — obligatorio para
+   agentes de Muse, con la regla dura de que la VM se reemplaza
+   constantemente (nada en `/tmp`, scripts en rutas durables).
 
 ## Estructura
 
@@ -96,6 +104,15 @@ docs/
   RESTORE.md                    runbook de restauración
   LESSONS.md                    lecciones pagadas el 2026-12-09
   EVIDENCE-2026-12-09.md        números verificados del rescate real
+  MUSE-AGENTS.md                instrucciones obligatorias para agentes
+                                de Muse (VM reemplazable, registro vivo)
+PROGRESS.md                     registro vivo por agente/recurso (%,
+                                velocidad, ETA, estado) — actualizar
+                                antes de cerrar, regla 8
+CHANGELOG.md                    todo lo hecho, cronológico, con qué
+                                funcionó, qué falló y ventajas/desventajas
+TODO.md                         todo list con checkboxes y responsable
+                                (agente ID) por servidor/recurso
 config/
   rclone.conf.example           plantilla (sin secretos)
   fleet-areas.tsv               áreas de disco por nodo (ejemplo real)
