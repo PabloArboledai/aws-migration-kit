@@ -114,3 +114,7 @@
    ambas cifras y el método de cada una. No borrar la discrepancia hasta
    re-verificarla.
 4. Commit + push con recibo antes de afirmar el avance fuera del repo.
+
+## Actualización 17:30 MST Dec 9 — Llaves + puente (agente 59af9564)
+- Llaves: inventario anidado completo en `~/workspace/llaves/` y en `llaves/` de este repo (sin valores en claro); `privado/` en claro solo en esta VM y en `C:\Users\Usuario\Desktop\llaves\privado\` (Lenovo), verificado por tamaño. ThinkPad rclone.conf traído 17:00 MST; HP One rclone.conf pendiente (scp agotó 120 s, archivo existe 8.694 B). Versión cifrada `llaves/cifrado/llaves-privado.tar.gz.age` (46.899 B, age, generada en fleet-1) en esta VM, en Lenovo y en este repo.
+- Puente: push por fleet-1 VERIFICADO. `aws-migration-kit` publicado: https://github.com/PabloArboledai/aws-migration-kit — ls-remote HEAD = 6c591ee. `aws-fleet-migration-kit` publicado: https://github.com/PabloArboledai/aws-fleet-migration-kit — ls-remote HEAD = 6bc4afc. Puente replicado (script + gh auth) en fleet-1, fleet-3, fleet-4, fleet-5; fleet-2 caído, pendiente.
