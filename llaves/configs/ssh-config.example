@@ -1,0 +1,14 @@
+# EJEMPLO — ~/.ssh/config (SIN valores, rutas de ejemplo)
+# La llave privada nunca va en el repo. Solo su ruta.
+
+Host fleet-1
+    HostName 100.83.15.66
+    User ec2-user
+    IdentityFile ~/.ssh/daniela-fleet.pem
+    IdentitiesOnly yes
+
+Host lenovo
+    HostName 100.76.224.90
+    User Usuario
+    IdentityFile ~/.ssh/lenovo-operator-rsa
+    IdentitiesOnly yes

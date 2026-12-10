@@ -1,0 +1,19 @@
+# EJEMPLO — nodes.yaml (registro de nodos, SIN credenciales)
+# El real vive en ops/mesh/nodes.yaml. Las credenciales se resuelven
+# en runtime por ops/ssh_pass_host.py, nunca van aquí.
+nodes:
+  - name: fleet-1
+    tailscale_ip: 100.83.15.66
+    user: ec2-user
+  - name: fleet-3
+    tailscale_ip: 100.96.110.125
+    user: ec2-user
+  - name: fleet-4
+    tailscale_ip: 100.127.178.37
+    user: ec2-user
+  - name: fleet-5
+    tailscale_ip: 100.74.166.115
+    user: ec2-user
+  - name: lenovo
+    tailscale_ip: 100.76.224.90
+    user: Usuario

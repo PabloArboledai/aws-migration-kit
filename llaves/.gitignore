@@ -1,0 +1,9 @@
+# NUNCA subir a GitHub el contenido en claro de privado/
+privado/
+*.pem
+*.key
+credentials
+rclone.conf
+keys.txt
+unlock-pin
+hosts.yml

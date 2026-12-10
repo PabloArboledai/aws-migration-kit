@@ -1,0 +1,15 @@
+# EJEMPLO — rclone.conf (SIN valores, rellenar en el host dueño por OAuth)
+# Copiar a ~/.config/rclone/rclone.conf (chmod 600) y autorizar cada remoto.
+# Nunca commitear el .conf real.
+
+[calamaro_andres]
+type = drive
+scope = drive
+token = {"access_token":"RELLENAR-POR-OAUTH","token_type":"Bearer","refresh_token":"RELLENAR-POR-OAUTH","expiry":"RELLENAR"}
+team_drive =
+
+[hola_planets]
+type = drive
+scope = drive
+token = {"access_token":"RELLENAR-POR-OAUTH","token_type":"Bearer","refresh_token":"RELLENAR-POR-OAUTH","expiry":"RELLENAR"}
+team_drive =
