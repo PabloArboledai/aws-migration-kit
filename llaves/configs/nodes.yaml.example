@@ -5,6 +5,10 @@ nodes:
   - name: fleet-1
     tailscale_ip: 100.83.15.66
     user: ec2-user
+  - name: fleet-2
+    tailscale_ip: 100.88.199.106
+    user: ec2-user
+    note: Offline desde ~03:30 MST Dec 9 (tailscale status en fleet-1 18:33 MST Dec 9: "offline, last seen 15h ago"; swarm: Down). EIP pública 3.149.46.35. Sin barrido 2026-12-09: 3 intentos fallidos 18:36:57/18:38:00/18:38:57 MST, queda pendiente, no muerto.
   - name: fleet-3
     tailscale_ip: 100.96.110.125
     user: ec2-user
